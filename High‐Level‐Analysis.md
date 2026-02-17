@@ -42,97 +42,45 @@ An administrator can:
 
 ---
 
-## Data Pipeline
-
-The platform integrates with **NYC Open Data** sources, specifically HPD (Department of Housing Preservation and Development) and 311 service request data. The ingestion pipeline operates as follows:
-
-- **Source**: NYC Open Data APIs (HPD violations, 311 complaints, building registrations)
-- **Frequency**: Weekly batch ingestion
-- **Processing**: Area-based segregation of data and calculation of change in safety scores based on previous metrics
-- **Output**: Up-to-date building risk scores, neighborhood safety ratings, and landlord portfolio assessments
-
----
-
 ## Epics
 
-### Data Ingestion & Risk Scoring
+### NYC Areawise Interactive Map
+- As a user, I want to browse an interactive heatmap of NYC color-coded by risk level so I can identify safer neighborhoods.
+- As a user, I want to search for a specific address or neighborhood on the map so I can evaluate a location I'm considering.
 
-Automated pipeline to fetch, process, and score NYC housing data for building and area risk assessment.
+### User Roles and Verification
+- As a user, I want to create an account and log in so I can access personalized features.
+- As a tenant, I want to submit verification documentation so I can be granted verified status and participate in the community.
 
-- As a platform, I want to ingest HPD violation data on a weekly basis so that building risk scores remain current.
-- As a platform, I want to ingest 311 complaint data so that tenant-reported issues are factored into risk assessments.
-- As a platform, I want to calculate area-based safety scores that reflect changes over time so that trends in neighborhood safety are visible.
-- As a platform, I want to aggregate violation and complaint data at the landlord level so that landlord portfolios provide meaningful risk signals.
+### Area Based Communities
+- As a user, I want to read neighborhood and building discussion threads so I can learn from other tenants' experiences.
+- As a verified tenant, I want to create posts and reply to threads in my neighborhood forum so I can share my experiences.
+- As a verified tenant, I want to upvote or downvote posts so the most helpful content is surfaced.
 
-### Search & Browse City Heatmap
+### Report Users and Posts
+- As a verified tenant, I want to report posts or users that violate community guidelines so the community stays trustworthy.
 
-Interactive map experience allowing users to visually explore NYC housing safety data.
+### DM For Users and Reporting
+- As a verified tenant, I want to directly message other users so I can have private conversations about building or neighborhood concerns.
+- As a user, I want to report inappropriate direct messages so that abuse can be addressed.
 
-- As a prospective tenant, I want to view an interactive heatmap of NYC color-coded by risk level so that I can quickly identify safer areas to live.
-- As a prospective tenant, I want to filter the heatmap by violation type (e.g., lead paint, elevator issues, pest infestations) so that I can focus on risks that matter most to me.
-- As a prospective tenant, I want to search for a specific address or neighborhood and see it highlighted on the map so that I can evaluate a location I'm considering.
-- As a prospective tenant, I want to zoom into a neighborhood and see building-level risk indicators so that I can compare specific buildings.
+### Admin Dashboard
+- As an admin, I want to review flagged posts and users so I can take appropriate moderation action.
+- As an admin, I want to manage user roles, permissions, and bans so the platform remains safe.
+- As an admin, I want to verify tenant documentation submissions so only legitimate tenants gain verified status.
 
-### Building Profile & Risk Assessment
+### Public Portfolio for Landlords
+- As a user, I want to view a landlord's full portfolio of properties with aggregated risk scores so I can assess their track record.
+- As a user, I want to see violation histories across a landlord's buildings so I can identify patterns of neglect.
 
-Detailed building pages with ML-powered risk scores and historical data.
+### Weekly Cron Jobs for Data Ingestion and Score Updates
+- As a platform, I want to ingest HPD violation and 311 complaint data weekly so building risk scores stay current.
+- As a platform, I want to recalculate area-based safety scores on each ingestion so trends remain visible.
 
-- As a prospective tenant, I want to view a building's overall risk score so that I can quickly assess its safety.
-- As a prospective tenant, I want to see a breakdown of a building's violation history (by type, date, and severity) so that I can understand what issues have occurred.
-- As a prospective tenant, I want to see 311 complaints associated with a building so that I know what tenants have reported.
-- As a prospective tenant, I want to see how a building's risk score has changed over time so that I can identify improving or worsening trends.
+### Risk Change (Calculation and Alerts)
+- As a user, I want to see how a building's or area's risk score has changed over time so I can spot improving or worsening trends.
+- As a user, I want to be notified when a subscribed area's risk score changes significantly.
 
-### Neighborhood & Building Discussions
-
-Community forums tied to locations for tenant knowledge sharing.
-
-- As a prospective tenant, I want to read discussion threads about a neighborhood so that I can learn from others' experiences before moving there.
-- As a prospective tenant, I want to read discussion threads about a specific building so that I can get firsthand tenant perspectives.
-- As a verified tenant, I want to create a new discussion post in my neighborhood's community forum so that I can share my experiences.
-- As a verified tenant, I want to reply to existing discussion threads so that I can contribute to ongoing conversations.
-- As a verified tenant, I want to report a post or user that violates community guidelines so that the community remains trustworthy.
-
-### Risk-Change Alerts & Subscriptions
-
-Notification system for tracking changes in building and area risk scores.
-
-- As a prospective tenant, I want to subscribe to risk-change alerts for a specific area so that I'm notified when conditions change.
-- As a prospective tenant, I want to subscribe to risk-change alerts for a specific building so that I can monitor a building I'm considering.
-- As a user, I want to manage my alert subscriptions so that I only receive notifications I care about.
-- As a user, I want to receive alerts via email when a subscribed area's risk score changes significantly.
-
-### Landlord Portfolio
-
-Aggregated view of a landlord's properties and their associated risk data.
-
-- As a prospective tenant, I want to view a landlord's full portfolio of properties so that I can assess their track record.
-- As a prospective tenant, I want to see aggregated risk scores across a landlord's portfolio so that I can identify patterns of neglect.
-- As a prospective tenant, I want to see the total number and types of violations across a landlord's properties so that I can make informed decisions.
-
-### Community Engagement (Verified Tenants)
-
-Features that empower verified tenants to contribute to and curate community content.
-
-- As a verified tenant, I want to upvote helpful posts so that the best information is surfaced to other users.
-- As a verified tenant, I want to downvote unhelpful or misleading posts so that low-quality content is deprioritized.
-- As a verified tenant, I want to report inappropriate posts so that administrators can take action.
-- As a verified tenant, I want to report users who consistently post harmful content so that the community stays safe.
-
-### Account Registration & Verification
-
-User account creation and tenant verification process.
-
-- As a user, I want to create an account with my email and password so that I can access personalized features.
-- As a user, I want to log into my account so that I can access my subscriptions and community posts.
-- As a user, I want to reset my password via email if I forget it so that I can regain access to my account.
-- As a tenant, I want to submit verification documentation so that I can be granted verified tenant status and participate in community discussions.
-
-### Administration & Moderation
-
-Tools for administrators to maintain platform integrity and manage users.
-
-- As an administrator, I want to review flagged posts so that I can remove content that violates community guidelines.
-- As an administrator, I want to review flagged users so that I can take action against those who repeatedly violate guidelines.
-- As an administrator, I want to manage user roles and permissions so that access levels are properly maintained.
-- As an administrator, I want to verify tenant documentation submissions so that only legitimate tenants gain verified status.
-- As an administrator, I want to ban or suspend users who repeatedly violate community guidelines so that the platform remains safe and trustworthy.
+### User Subscription and Delivery for Area Based Risk Alert
+- As a user, I want to subscribe to risk-change alerts for specific areas or buildings so I'm informed when conditions change.
+- As a user, I want to manage my alert subscriptions and choose my delivery preference (email, in-app) so I only get notifications I care about.
