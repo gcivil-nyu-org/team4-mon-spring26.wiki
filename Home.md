@@ -1,24 +1,6 @@
-Welcome to the team4-mon-spring26 wiki!
-# TenantGuard NYC - Wiki
-
-Welcome to the **TenantGuard NYC** wiki -- the central knowledge base for our ML-powered platform that helps NYC tenants make informed housing decisions.
-
-## About
-
-TenantGuard NYC aggregates public housing data from NYC Open Data (HPD violations, 311 complaints, building registrations) and uses machine learning to generate building-level risk scores. The platform provides an interactive city heatmap, detailed building profiles, landlord portfolio views, community discussion forums, and risk-change alert subscriptions -- empowering prospective and current tenants to evaluate safety before signing a lease.
-
 ## Wiki Pages
 
 - [High Level Analysis](High-Level-Analysis) -- High-level context diagram, user personas, and epics with user stories
-
-## Tech Stack
-
-| Layer | Technology |
-|-------|-----------|
-| Backend | Django 5.0+ |
-| ML | scikit-learn |
-| Database | PostgreSQL |
-| Data Source | NYC Open Data SODA API |
 
 ## Team
 
