@@ -44,43 +44,43 @@ An administrator can:
 
 ## Epics
 
-### NYC Areawise Interactive Map
+### 1. NYC Areawise Interactive Map
 - As a user, I want to browse an interactive heatmap of NYC color-coded by risk level so I can identify safer neighborhoods.
 - As a user, I want to search for a specific address or neighborhood on the map so I can evaluate a location I'm considering.
 
-### User Roles and Verification
+### 2. User Roles and Verification
 - As a user, I want to create an account and log in so I can access personalized features.
 - As a tenant, I want to submit verification documentation so I can be granted verified status and participate in the community.
 
-### Area Based Communities
+### 3. Area Based Communities
 - As a user, I want to read neighborhood and building discussion threads so I can learn from other tenants' experiences.
 - As a verified tenant, I want to create posts and reply to threads in my neighborhood forum so I can share my experiences.
 - As a verified tenant, I want to upvote or downvote posts so the most helpful content is surfaced.
 
-### Report Users and Posts
+### 4. Report Users and Posts
 - As a verified tenant, I want to report posts or users that violate community guidelines so the community stays trustworthy.
 
-### DM For Users and Reporting
+### 5. DM For Users and Reporting
 - As a verified tenant, I want to directly message other users so I can have private conversations about building or neighborhood concerns.
 - As a user, I want to report inappropriate direct messages so that abuse can be addressed.
 
-### Admin Dashboard
+### 6. Admin Dashboard
 - As an admin, I want to review flagged posts and users so I can take appropriate moderation action.
 - As an admin, I want to manage user roles, permissions, and bans so the platform remains safe.
 - As an admin, I want to verify tenant documentation submissions so only legitimate tenants gain verified status.
 
-### Public Portfolio for Landlords
+### 7. Public Portfolio for Landlords
 - As a user, I want to view a landlord's full portfolio of properties with aggregated risk scores so I can assess their track record.
 - As a user, I want to see violation histories across a landlord's buildings so I can identify patterns of neglect.
 
-### Weekly Cron Jobs for Data Ingestion and Score Updates
+### 8. Weekly Cron Jobs for Data Ingestion and Score Updates
 - As a platform, I want to ingest HPD violation and 311 complaint data weekly so building risk scores stay current.
 - As a platform, I want to recalculate area-based safety scores on each ingestion so trends remain visible.
 
-### Risk Change (Calculation and Alerts)
+### 9. Risk Change (Calculation and Alerts)
 - As a user, I want to see how a building's or area's risk score has changed over time so I can spot improving or worsening trends.
 - As a user, I want to be notified when a subscribed area's risk score changes significantly.
 
-### User Subscription and Delivery for Area Based Risk Alert
+### 10. User Subscription and Delivery for Area Based Risk Alert
 - As a user, I want to subscribe to risk-change alerts for specific areas or buildings so I'm informed when conditions change.
 - As a user, I want to manage my alert subscriptions and choose my delivery preference (email, in-app) so I only get notifications I care about.
