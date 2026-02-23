@@ -1,6 +1,7 @@
 ## Wiki Pages
 
 - [High Level Analysis](High-Level-Analysis) -- High-level context diagram, user personas, and epics with user stories
+- [High Level Design](High-Level-Design) -- Sequence and deployment diagrams for map-related user stories
 
 ## Team
 
