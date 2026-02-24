@@ -32,7 +32,7 @@ Hovering over an area shows a tooltip with the risk score and top issue. A 300ms
 
 ![Alt text](https://raw.githubusercontent.com/gcivil-nyu-org/team4-mon-spring26/develop/assets/high-level-design-diagrams/design_doc_diag_3.png)
 
----
+<!-- --- -->
 
 <!-- ## Click Area -- View 311 Complaints & Tenant Posts (Stories #17, #18)
 
@@ -40,7 +40,7 @@ Clicking an area opens an info panel. 311 complaints are fetched **real-time fro
 
 ![Alt text](https://raw.githubusercontent.com/gcivil-nyu-org/team4-mon-spring26/develop/assets/high-level-design-diagrams/design_doc_diag_4.png) -->
 
----
+<!-- --- -->
 
 <!-- ## Filter by Specific Building (Story #19)
 
@@ -48,7 +48,7 @@ Within an area, the user can filter to see issues for a single building. Uses BB
 
 ![Alt text](https://raw.githubusercontent.com/gcivil-nyu-org/team4-mon-spring26/develop/assets/high-level-design-diagrams/design_doc_diag_5.png) -->
 
----
+<!-- --- -->
 
 <!-- ## Deployment Diagram
 
