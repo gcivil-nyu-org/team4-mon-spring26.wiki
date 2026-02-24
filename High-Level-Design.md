@@ -66,6 +66,7 @@ Shows how TenantGuard NYC components are deployed on AWS infrastructure and how 
 | #15 | Heat map of areas by severity score | Load Map (heat layer) |
 | #16 | Hover over area for score + issue summary | Hover Summary |
 | #17 | See tenant posts for an area | Click Area (Posts tab) |
-<!-- | #18 | See 311 complaints for an area | Click Area (Complaints tab) |
-| #19 | Filter issues by specific building | Filter by Building | -->
+building | Filter by Building | -->
 | #20 | Search by address to jump to area | Search by Address |
+<!-- | #18 | See 311 complaints for an area | Click Area (Complaints tab) |
+| #19 | Filter issues by specific 
